@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: black;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: black;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  color: white;
+  font-size: 24px;
+}
+.logo span {
+  color: red;
+}
+.nav-links a {
+  color: white;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: red;
+}
+.home {
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home-overlay {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 45px;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+}
+.home-overlay h1 {
+  font-size: 48px;
+  margin: 0;
+}
+.home-overlay h2 {
+  color: red;
+  margin: 10px 0;
+}
+.home-overlay p {
+  font-size: 18px;
+}
+.home-overlay button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: red;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.home-overlay button:hover {
+  background: darkred;
+}
+.programs {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  padding: 40px;
+  color: white;
+}
+.programs h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+.program-card {
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.program-card:hover {
+  transform: scale(1.05);
+}
+.program-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+.program-card h3 {
+  padding: 15px;
+}
+.members {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.member-box {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 30px;
+  color: white;
+  width: 360px;
+  border-radius: 10px;
+}
+.member-box h2 {
+  text-align: center;
+}
+.member-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+}
+.member-box button {
+  padding: 6px 12px;
+  margin: 5px;
+  background: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.member-box button:hover {
+  background: darkred;
+}
+.member-box ul {
+  list-style: none;
+  padding: 0;
+}
+.member-box li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+}
